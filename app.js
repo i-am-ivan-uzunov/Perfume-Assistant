@@ -3,13 +3,15 @@ const readline = require("readline");
 
 function getPefumeRecommendations(
   inventory,
-  chosenSeason,
-  chosenVibe,
+  chosenSeasons,
+  chosenVibes,
   maxPrice,
 ) {
   return inventory.filter((perfume) => {
-    const matchesSeason = perfume.season.includes(chosenSeason.toLowerCase());
-    const matchesVibe = perfume.vibe.includes(chosenVibe.toLowerCase());
+    const matchesSeason = chosenSeasons.some((season) =>
+      perfume.season.includes(season),
+    );
+    const matchesVibe = chosenVibes.some((vibe) => perfume.vibe.includes(vibe));
     const matchesPrice = perfume.price <= maxPrice;
 
     return matchesSeason && matchesVibe && matchesPrice;
@@ -33,18 +35,27 @@ fs.readFile("perfumes.json", "utf8", (err, data) => {
 
   rl.question(
     "What season do you plan to use the perfume for? ",
-    (chosenSeason) => {
+    (seasonInput) => {
       rl.question(
         "What vibe do you want the perfume to give off? ",
-        (chosenVibe) => {
+        (vibeInput) => {
           rl.question("What is your maximum budget? ", (maxPrice) => {
-            maxPrice = Number(maxPrice);
+            const seasonsArray = seasonInput
+              .toLowerCase()
+              .split(",")
+              .map((s) => s.trim());
+            const vibesArray = vibeInput
+              .toLowerCase()
+              .split(",")
+              .map((v) => v.trim());
+            const budget = Number(maxPrice);
+            const budget = Number(maxPrice);
 
             const recommendations = getPefumeRecommendations(
               perfumes,
-              chosenSeason,
-              chosenVibe,
-              maxPrice,
+              seasonsArray,
+              vibesArray,
+              budget,
             );
 
             console.log("These are our recommendations:");
