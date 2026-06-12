@@ -49,7 +49,6 @@ fs.readFile("perfumes.json", "utf8", (err, data) => {
               .split(",")
               .map((v) => v.trim());
             const budget = Number(maxPrice);
-            const budget = Number(maxPrice);
 
             const recommendations = getPefumeRecommendations(
               perfumes,
@@ -62,7 +61,7 @@ fs.readFile("perfumes.json", "utf8", (err, data) => {
             if (recommendations.length > 0) {
               for (let i = 0; i < recommendations.length; i++) {
                 console.log(
-                  `${i + 1} ${recommendations[i].brand} - ${recommendations[i].name} - ${recommendations[i].price}€`,
+                  `${i + 1}. ${recommendations[i].brand} - ${recommendations[i].name} - ${recommendations[i].price}€`,
                 );
               }
             } else {
