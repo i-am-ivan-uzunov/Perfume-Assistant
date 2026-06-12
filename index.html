@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfume Assistant 🧪✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Perfume Assistant</h1>
+            <p>Find your perfect niche or designer fragrance</p>
+        </header>
+
+        <main>
+            <section class="filter-section">
+                
+                <div class="filter-group">
+                    <h3>Select Seasons:</h3>
+                    <div class="checkbox-container">
+                    <label class="checkbox-item"><input type="checkbox" name="season" value="spring"> Spring</label>
+                    <label class="checkbox-item"><input type="checkbox" name="season" value="summer"> Summer</label>
+                    <label class="checkbox-item"><input type="checkbox" name="season" value="fall"> Fall</label>
+                    <label class="checkbox-item"><input type="checkbox" name="season" value="winter"> Winter</label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Select Vibes:</h3>
+                    <div class="checkbox-container">
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="sweet"> Sweet</label>
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="fresh"> Fresh</label>
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="spicy"> Spicy</label>
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="tropical"> Tropical</label>
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="fruity"> Fruity</label>
+                    <label class="checkbox-item"><input type="checkbox" name="vibe" value="woody"> Woody</label>
+                    </div>
+                </div>
+
+                    <div class="filter-group">
+                        <h3>Maximum Budget (€):</h3>
+                        <input type="number" id="budgetInput" placeholder="e.g. 200" min="0">
+                    </div>
+
+                <button id="searchBtn">Find Recommendations</button>
+
+            </section>
+
+            <section class="results-section">
+                <h2>Our Recommendations:</h2>
+                <ul id="predictionsList">
+                    <p class="placeholder-text">Select criteria and click the button to see results.</p>
+                </ul>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="ui-app.js" type="module"></script>
+</body>
+</html>
