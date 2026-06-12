@@ -44,5 +44,5 @@ To run this project locally, ensure you have \[Node.js](https://nodejs.org/) ins
 
 &#x20;  ```bash
 
-&#x20;  git clone \[https://github.com/i-am-ivan-uzunov/Perfume-Assistant.git](https://github.com/YOUR\_GITHUB\_USERNAME/Perfume-Assistant.git)
+&#x20;  git clone \[https://github.com/i-am-ivan-uzunov/Perfume-Assistant.git](https://github.com/i-am-ivan-uzunov/Perfume-Assistant.git)
 
