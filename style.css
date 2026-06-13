@@ -183,3 +183,18 @@ input[type="checkbox"] {
   color: #64748b;
   line-height: 1.5;
 }
+
+.perfume-brand {
+  color: #4158d0;
+  font-weight: 700;
+}
+
+.perfume-tag {
+  background: linear-gradient(45deg, #4158d0, #c850c0);
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(200, 80, 192, 0.2);
+}

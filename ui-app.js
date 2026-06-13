@@ -44,7 +44,14 @@ async function init() {
   `;
     } else {
       for (let perfume of recommendations) {
-        predictionsList.innerHTML += `<li>${perfume.brand} - ${perfume.name} ${perfume.price}€</li>`;
+        predictionsList.innerHTML += `
+  <li>
+    <span class="perfume-info">
+      <strong class="perfume-brand">${perfume.brand}</strong> - ${perfume.name}
+    </span>
+    <span class="perfume-tag">${perfume.price}€</span>
+  </li>
+`;
       }
     }
   });
